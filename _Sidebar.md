@@ -1,5 +1,5 @@
 ### Story / 스토리
-- [[Story – Main]]
+- [[Main]]
 - [[Characters]]
   - [[Aria]]
   - [[Mireille]]
