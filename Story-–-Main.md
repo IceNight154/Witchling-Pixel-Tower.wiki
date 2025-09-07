@@ -1,5 +1,8 @@
 # 메인 스토리 - Main Story
 
+<img width="800" height="601" alt="image" src="https://github.com/user-attachments/assets/9302ac66-44a9-4e68-8e8c-a0cff7daf93d" />
+
+
 ## 개요 - Overview
 수 년에 한 번 열리는 정식 마녀 승급시험. 응시자들은 수백 년 전부터 갑자기 나타나기 시작한 **탑**을 등반하여, 각 탑에 하나씩 존재한다고 전해지는 **코어**를 회수해야 한다. 주인공은 승급을 꿈꾸는 **견습 마녀들**이다.
 
