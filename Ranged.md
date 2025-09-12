@@ -33,4 +33,4 @@
 | 스프라이트  | 이름 / 효과 |
 | :------------: | :-------------: |
 | <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/8b39bce7-7e67-4239-90bb-cdb7aa2790e8" />    | 마법의 특이점(Magic Singularity) |
-| <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/2eab7225-b1bd-44ba-9cce-fd0ff4c3549e" />  | 명중 지점을 기준으로 _7×7_ 의 대폭발을 일으킵니다. 이어서 _5턴_ 동안 ‘중력장’을 전개하여 범위 내 적에게 매턴 피해를 주고, 매턴 중심으로 1칸씩 끌어당깁니다. |
+| <img width="22" height="22" alt="image" src="https://github.com/user-attachments/assets/2eab7225-b1bd-44ba-9cce-fd0ff4c3549e" />  | 명중 지점을 기준으로 _7×7_ 의 대폭발을 일으킵니다. 이어서 _5턴_ 동안 ‘중력장’을 전개하여 범위 내 적에게 매턴 피해를 주고, 매턴 중심으로 1타일씩 끌어당깁니다. |
