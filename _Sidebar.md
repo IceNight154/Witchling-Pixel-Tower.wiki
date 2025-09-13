@@ -3,6 +3,6 @@
 - [[Characters]]
   - [[아리아(Aria)]]
 - [[Codex]]
-  - [[Melee]]
+  - [[근거리 코덱스(Melee)]]
   - [[Ranged]]
   - [[Cast]]
